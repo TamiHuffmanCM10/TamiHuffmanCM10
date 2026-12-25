@@ -1,16 +1,17 @@
-## Hi there 👋
+# Greetings, I'm TamiHuffmanCM10
 
-<!--
-**TamiHuffmanCM10/TamiHuffmanCM10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer. Stay curious.
 
-Here are some ideas to get you started:
+> DevOps engineer | Java. Playing with databases. Into photography and hot sauce.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Scala, Perl, JavaScript & React, SQL, Bash, Go & Docker.
+
+**What are you interested in?**
+Mostly automation and developer tooling.
+
+**What do you do outside of code?**
+Into kernel hacking and music. Always up for a good book recommendation.
+
+**What are you working on right now?**
+Learning R and Go; Exploring CLI design; Building a weekend experiment.
